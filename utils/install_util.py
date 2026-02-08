@@ -13,6 +13,6 @@ def get_missing_requirements_message():
         extra = "-s "
     return f"""
 Please install the updated requirements.txt file by running:
-{sys.executable} {extra}-m pip install -r {requirements_path}
+{sys.executable} {extra}-m  pipenv install --pre -r {requirements_path} -i pytorch_cuda --system
 If you are on the portable package you can run: update\\update_comfyui.bat to solve this problem.
 """.strip()
